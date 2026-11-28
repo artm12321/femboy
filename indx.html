@@ -1,96 +1,29 @@
-
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Магазин товарів</title>
+    <title>Robocode Marketplace</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- Шапка сайту -->
     <header>
-        <h1>Мій магазин</h1>
-
+        <h1>Robocode Marketplace</h1>
         <div id="cart">
-            <button id="cart-button">
-                <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Кошик">
+            <button id="cart-button" onclick="openCart()">
+                <img src="img/cart.png" alt="cart">
             </button>
-
             <div id="cart-products" class="hide">
-                <h3>Кошик</h3>
-                <div id="cart-list"></div>
-                <p>Кількість товарів: <span id="cart-count">0</span></p>
-                <button id="clear-cart">Очистити кошик</button>
+                Cart is empty
             </div>
         </div>
     </header>
-
-    <!-- Основна частина -->
     <main>
-
-        <h2>Наші товари</h2>
-
-        <section id="products-grid">
-
-            <div class="product">
-                <h2>Товар 1</h2>
-                <img class="product-photo" src="https://placehold.co/200x150" alt="Товар 1">
-                <p>Опис першого товару.</p>
-                <p>Ціна: 500 грн</p>
-                <a href="#">Детальніше</a>
-                <button>Купити</button>
-            </div>
-
-            <div class="product">
-                <h2>Товар 2</h2>
-                <img class="product-photo" src="https://placehold.co/200x150" alt="Товар 2">
-                <p>Опис другого товару.</p>
-                <p>Ціна: 750 грн</p>
-                <a href="#">Детальніше</a>
-                <button>Купити</button>
-            </div>
-
-            <div class="product">
-                <h2>Товар 3</h2>
-                <img class="product-photo" src="https://placehold.co/200x150" alt="Товар 3">
-                <p>Опис третього товару.</p>
-                <p>Ціна: 1000 грн</p>
-                <a href="#">Детальніше</a>
-                <button>Купити</button>
-            </div>
-
-            <div class="product">
-                <h2>Товар 4</h2>
-                <img class="product-photo" src="https://placehold.co/200x150" alt="Товар 4">
-                <p>Опис четвертого товару.</p>
-                <p>Ціна: 1200 грн</p>
-                <a href="#">Детальніше</a>
-                <button>Купити</button>
-            </div>
-
-            <div class="product">
-                <h2>Товар 5</h2>
-                <img class="product-photo" src="https://placehold.co/200x150" alt="Товар 5">
-                <p>Опис п'ятого товару.</p>
-                <p>Ціна: 1500 грн</p>
-                <a href="#">Детальніше</a>
-                <button>Купити</button>
-            </div>
-
-            <div class="product">
-                <h2>Товар 6</h2>
-                <img class="product-photo" src="https://placehold.co/200x150" alt="Товар 6">
-                <p>Опис шостого товару.</p>
-                <p>Ціна: 2000 грн</p>
-                <a href="#">Детальніше</a>
-                <button>Купити</button>
-            </div>
-
-        </section>
-
+        <div id="products-grid">
+            
+        </div>
     </main>
-
 </body>
+<script src="script.js" defer></script>
 </html>
